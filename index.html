@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>テキスト野球 / Baseball Logger サポート</title>
+<meta name="description" content="テキスト野球（Baseball Logger）のサポートページです。Support page for Baseball Logger.">
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.8;
+    background: #f4f7f4;
+    color: #1c2b1c;
+  }
+  header {
+    background: linear-gradient(135deg, #14532d, #1d7a3a);
+    color: #fff;
+    padding: 2.5rem 1.25rem 2rem;
+    text-align: center;
+  }
+  header h1 { margin: 0 0 .4rem; font-size: 1.9rem; }
+  header p { margin: 0; opacity: .9; }
+  main { max-width: 760px; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+  section {
+    background: #fff;
+    border-radius: 14px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 1px 4px rgba(20, 83, 45, .08);
+  }
+  h2 { color: #14532d; font-size: 1.25rem; margin: .2rem 0 .8rem; }
+  h3 { font-size: 1.02rem; margin: 1.1rem 0 .3rem; }
+  p, li { font-size: .98rem; }
+  ul { padding-left: 1.3rem; }
+  a { color: #1d7a3a; }
+  .en { color: #445544; }
+  footer { text-align: center; color: #6b7a6b; font-size: .85rem; padding-bottom: 2rem; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #10160f; color: #e2eadf; }
+    section { background: #1a241a; box-shadow: none; }
+    h2 { color: #7fd08f; }
+    a { color: #7fd08f; }
+    .en { color: #b9c6b4; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>⚾ テキスト野球</h1>
+  <p>Baseball Logger — サポート / Support</p>
+</header>
+<main>
+  <section>
+    <h2>このアプリについて</h2>
+    <p>「テキスト野球」は、選手・チームのデータをテキストで編集して、シーズンの結果を見て楽しむ野球シミュレーションゲームです。2リーグ12チーム、1チーム144試合のシーズンを進めて、順位表・成績・1球ごとの試合ログを見直せます。日本語／英語、iPhone・iPad・Macに対応しています。</p>
+    <p class="en"><strong>About:</strong> Baseball Logger is a baseball simulation game where you edit player and team data as text and enjoy the season results — standings, player stats, and pitch-by-pitch game logs. 2 leagues, 12 teams, 144 games per team. Available in Japanese and English on iPhone, iPad, and Mac.</p>
+  </section>
+
+  <section>
+    <h2>よくある質問</h2>
+
+    <h3>シーズンはどう進めますか？</h3>
+    <p>順位表タブの「シーズンを最後まで進める」ボタンを押すと、残りの試合がすべて進みます。1試合だけ・10試合だけ進めることもできます。結果は順位表・成績タブと、各試合のログで確認できます。</p>
+
+    <h3>選手データを編集したらどうなりますか？</h3>
+    <p>データタブで選手・チームを編集すると、変更を反映するかどうか確認されます。反映するとシーズンは0試合目からやり直しになります。反映しない場合は編集内容も元に戻ります。</p>
+
+    <h3>データの書き出し・読み込みはできますか？</h3>
+    <p>できます。データタブの「書き出し」で現在のチームデータをテキストファイルとして共有でき、「ファイル読込」で読み込めます。設定タブからは日程や成績・ログの出力、テンプレートの出力もできます。日程は <code>A1-A2</code> 形式のテキストで、7試合の短期決戦のような日程も組めます。</p>
+
+    <h3>編集したデータはどこに保存されますか？</h3>
+    <p>端末内のアプリのドキュメントフォルダに保存されます。外部サーバーへ送信されることはありません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+    <h3>デフォルトのデータに戻したい</h3>
+    <p>データタブの「デフォルトに戻す」で、初期の12チームのデータに戻せます。</p>
+
+    <h3>英語で使えますか？</h3>
+    <p>端末の言語設定が英語の場合、画面・チーム名・選手名・試合ログも英語で表示されます。ご自身で編集したデータは、そのまま使われます。</p>
+  </section>
+
+  <section class="en">
+    <h2>FAQ (English)</h2>
+
+    <h3>How do I advance the season?</h3>
+    <p>Tap “Play to End of Season” on the Standings tab to simulate all remaining games, or advance 1 or 10 games at a time. Check the results in the standings, stats, and per-game logs.</p>
+
+    <h3>What happens when I edit player data?</h3>
+    <p>After editing teams or players on the Data tab, you will be asked whether to apply the changes. Applying them restarts the season from game 0. Declining reverts your edits.</p>
+
+    <h3>Can I export and import data?</h3>
+    <p>Yes. Use “Export” on the Data tab to share the current team data as a text file, and “Load File” to import it. The Settings tab also exports schedules, stats, logs, and templates. Schedules use a simple <code>A1-A2</code> text format, so short series (such as a 7-game series) are possible.</p>
+
+    <h3>Where is my edited data stored?</h3>
+    <p>Only in the app’s Documents folder on your device. Nothing is sent to any server. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+
+    <h3>How do I restore the default data?</h3>
+    <p>Use “Restore Defaults” on the Data tab to return to the original 12 teams.</p>
+  </section>
+
+  <section>
+    <h2>お問い合わせ / Contact</h2>
+    <p>ご質問・ご要望・不具合のご報告は、App Storeのアプリページに記載のデベロッパ連絡先からお送りください。その際、アプリのバージョンと端末・OSのバージョンを添えていただけると助かります。</p>
+    <p class="en">For questions, requests, or bug reports, please use the developer contact information on the app’s App Store page. Including the app version, your device, and OS version helps us investigate.</p>
+  </section>
+</main>
+<footer>テキスト野球 / Baseball Logger</footer>
+</body>
+</html>
